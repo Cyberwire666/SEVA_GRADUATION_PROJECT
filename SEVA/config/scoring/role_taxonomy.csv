@@ -1,0 +1,18 @@
+keyword,role_family,seniority_level
+ceo,Executive,C-Level
+cto,Executive,C-Level
+vp,Executive,VP
+director,Executive,Director
+software engineer,Engineering,Mid
+senior software engineer,Engineering,Senior
+data scientist,Engineering,Mid
+security analyst,Security,Mid
+soc analyst,Security,Mid
+devops engineer,IT,Mid
+network engineer,IT,Mid
+accountant,Finance,Mid
+financial analyst,Finance,Mid
+hr manager,HR,Manager
+recruiter,HR,Mid
+operations manager,Operations,Manager
+customer support,Support,Mid

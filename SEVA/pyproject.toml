@@ -1,0 +1,23 @@
+[project]
+name = "seva"
+version = "0.1.0"
+description = "Structured OSINT scraping toolkit"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "pandas",
+    "beautifulsoup4",
+    "python-dotenv",
+    "staffspy",
+    "twscrape",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"

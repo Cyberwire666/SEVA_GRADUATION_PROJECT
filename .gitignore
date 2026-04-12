@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+accounts.db
+session.pkl
+data/outputs/*.csv
+backup/
+SEVA.zip

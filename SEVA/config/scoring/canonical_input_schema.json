@@ -1,0 +1,75 @@
+{
+  "schema_name": "employee_social_engineering_input_schema",
+  "schema_version": "1.0",
+
+  "required_fields": [
+    {
+      "name": "id",
+      "type": "integer",
+      "description": "Unique employee identifier"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Full employee name"
+    },
+    {
+      "name": "first_name",
+      "type": "string",
+      "description": "Employee first name"
+    },
+    {
+      "name": "last_name",
+      "type": "string",
+      "description": "Employee last name"
+    },
+    {
+      "name": "profile_link",
+      "type": "string",
+      "description": "LinkedIn profile URL"
+    },
+    {
+      "name": "current_position",
+      "type": "string",
+      "description": "Current employee job title"
+    },
+    {
+      "name": "current_company",
+      "type": "string",
+      "description": "Current company name"
+    }
+  ],
+
+  "optional_fields": [
+    {
+      "name": "location",
+      "type": "string",
+      "description": "Employee geographic location"
+    },
+    {
+      "name": "headline",
+      "type": "string",
+      "description": "Professional headline"
+    },
+    {
+      "name": "followers",
+      "type": "integer",
+      "description": "Number of LinkedIn followers"
+    },
+    {
+      "name": "connections",
+      "type": "integer",
+      "description": "Number of LinkedIn connections"
+    },
+    {
+      "name": "skills",
+      "type": "array",
+      "description": "List of professional skills"
+    },
+    {
+      "name": "emails_in_bio",
+      "type": "array",
+      "description": "Emails found in profile bio"
+    }
+  ]
+}

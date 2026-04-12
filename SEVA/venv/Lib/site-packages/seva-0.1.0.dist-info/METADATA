@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: seva
+Version: 0.1.0
+Summary: Structured OSINT scraping toolkit
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: requests
+Requires-Dist: pandas
+Requires-Dist: beautifulsoup4
+Requires-Dist: python-dotenv
+Requires-Dist: staffspy
+Requires-Dist: twscrape
+
+# SEVA
+
+Structured OSINT scraping toolkit for:
+- Domain-based employee discovery
+- LinkedIn keyword scraping
+- X/Twitter keyword scraping
+
+## Setup
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .

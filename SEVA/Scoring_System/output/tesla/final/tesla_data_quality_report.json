@@ -1,0 +1,11 @@
+{
+  "total_rows": 130,
+  "good_rows": 89,
+  "review_rows": 41,
+  "low_quality_rows": 0,
+  "headless_rows": 19,
+  "suspected_non_person_rows": 6,
+  "possible_duplicate_rows": 40,
+  "rows_missing_required_3_or_more": 19,
+  "average_completeness": 0.5390894819466246
+}

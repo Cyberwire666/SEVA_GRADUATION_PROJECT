@@ -1,0 +1,62 @@
+{
+  "schema_name": "employee_exposure_scoring_output",
+  "schema_version": "1.0",
+
+  "fields": [
+    {
+      "name": "employee_id",
+      "type": "integer",
+      "description": "Unique employee identifier"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Employee full name"
+    },
+    {
+      "name": "role_family",
+      "type": "string",
+      "description": "Employee role category"
+    },
+    {
+      "name": "seniority_level",
+      "type": "string",
+      "description": "Employee seniority level"
+    },
+    {
+      "name": "identity_exposure_score",
+      "type": "float",
+      "description": "Exposure related to personal identity information"
+    },
+    {
+      "name": "social_reach_score",
+      "type": "float",
+      "description": "Exposure related to social network reach"
+    },
+    {
+      "name": "technical_exposure_score",
+      "type": "float",
+      "description": "Exposure related to technical information"
+    },
+    {
+      "name": "total_exposure_score",
+      "type": "float",
+      "description": "Final calculated exposure risk score"
+    },
+    {
+      "name": "confidence_score",
+      "type": "float",
+      "description": "Confidence level in the scoring result"
+    },
+    {
+      "name": "severity_level",
+      "type": "string",
+      "description": "Risk classification (Low, Medium, High)"
+    },
+    {
+      "name": "risk_factors",
+      "type": "array",
+      "description": "List of detected exposure risks"
+    }
+  ]
+}

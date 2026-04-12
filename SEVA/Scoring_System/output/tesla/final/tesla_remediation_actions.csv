@@ -1,0 +1,101 @@
+﻿company_name,employee_key,overall_exposure_score,severity_band,recommended_actions
+tesla,-jacob-galloway,12.0,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,aamir-jamal,16.83,Low,Apply stricter access controls and monitoring. | Limit public visibility and audience exposure. | Reduce personal identifiable information exposure.
+tesla,abhishekdharmendrakumar,19.5,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,adolfo-rivera-38587558,11.56,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,alex-hauptman-a3652a193,16.92,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,alexklibisz,40.42,Moderate,Simplify profile narrative to reduce social engineering risk. | Reduce technical detail exposure in profile. | Reduce personal identifiable information exposure.
+tesla,alyssa-crull-b82320261,17.31,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,amartinez3,11.8,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,amirsolhi,59.42,High,Reduce technical detail exposure in profile. | Simplify profile narrative to reduce social engineering risk. | Reduce personal identifiable information exposure.
+tesla,anil-chandran-1857821b,15.02,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,anupama-30xy,20.13,Low,Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring. | Limit public visibility and audience exposure.
+tesla,arjunsamir,21.44,Low,Apply stricter access controls and monitoring. | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,arpan-nagar-231815152,27.44,Moderate,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Reduce technical detail exposure in profile.
+tesla,audrey-huang-59b7837b,10.81,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,austin-rehmar,15.78,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,berkan-delareyna-14786515a,28.61,Moderate,Simplify profile narrative to reduce social engineering risk. | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,bilon,21.04,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,brian-aeder-147a5656,33.92,Moderate,Simplify profile narrative to reduce social engineering risk. | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,bryn-cloud,26.27,Moderate,Simplify profile narrative to reduce social engineering risk. | Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target).
+tesla,cam-sneathen-b92754a2,16.59,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,casey-tuttle-07b6a662,18.11,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,cheng-huang-76387a30a,10.92,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,chetanpangam,18.9,Low,Apply stricter access controls and monitoring. | Limit public visibility and audience exposure. | Reduce personal identifiable information exposure.
+tesla,christianmalherbe,21.75,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Limit public contact details (remove email/phone).
+tesla,daniel-duck,11.62,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,daryl-coleman-33b6aa18,14.62,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,davidckiel,15.95,Low,Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure. | Reduce personal identifiable information exposure.
+tesla,deepesh-bhatia,14.48,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,dillon-dickey-53b85517b,11.69,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,dingkang-wang-661219a0,42.4,Moderate,Simplify profile narrative to reduce social engineering risk. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,elihammer,17.08,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target).
+tesla,gaurav-manicketh,13.95,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,gordonnlin,11.81,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,guneydas,28.24,Moderate,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,hassansyed2,14.61,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,headless,5.17,Low,Provide phishing awareness training (high authority target). | Apply stricter access controls and monitoring. | Monitor breached data and remove sensitive info.
+tesla,hypn05,19.6,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,igirard101,17.96,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,inkrypto,41.37,Moderate,Simplify profile narrative to reduce social engineering risk. | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,jacobmcalabrese,12.37,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,jason-smith-94383012,14.01,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,jeff-liang-4166109,11.54,Low,Limit public visibility and audience exposure. | Apply stricter access controls and monitoring. | Limit public contact details (remove email/phone).
+tesla,jeremy-goldman-dev,14.48,Low,Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,joe-puzzo-97612657,19.94,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Limit public contact details (remove email/phone).
+tesla,jonathan-sher,18.43,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,jose-torres-gonzalez,15.63,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,k-sav-6aa023263,16.31,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,karen-blakeley-6388a73,10.97,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,kavya-kothari-b9018a102,18.6,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,kenneth-machado,26.99,Moderate,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Reduce technical detail exposure in profile.
+tesla,kevin-lowe-80a14817,16.97,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,kevin-smith-18822125,14.19,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,korey-cralle-739374330,14.36,Low,Reduce personal identifiable information exposure. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,kristy-lin-124086115,25.36,Moderate,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Limit public contact details (remove email/phone).
+tesla,kumarkamal,28.76,Moderate,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Provide phishing awareness training (high authority target).
+tesla,lakshyajain,17.14,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,lance-a-woods-5b401463,12.78,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,lars-moravy-2225b038,20.69,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Provide phishing awareness training (high authority target).
+tesla,libochengdi,18.03,Low,Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring. | Limit public visibility and audience exposure.
+tesla,lixinpan,17.31,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,marcusaclayton,14.18,Low,Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure. | Reduce personal identifiable information exposure.
+tesla,matt-reddick-4a913411,26.36,Moderate,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,megan-giacobetti,20.41,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,melissa-tia-carrouthers,16.97,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Provide phishing awareness training (high authority target).
+tesla,mouritsen,10.39,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,naikadvait,16.12,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,nathan-crandall-aa41a95b,23.15,Low,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,nathanlow,12.09,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,neilbprasad,21.02,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Limit public contact details (remove email/phone).
+tesla,nelson-f-alvarez,22.24,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Provide phishing awareness training (high authority target).
+tesla,nichsecord,29.59,Moderate,Apply stricter access controls and monitoring. | Limit public visibility and audience exposure. | Reduce personal identifiable information exposure.
+tesla,nikhil-i-49b623ba,11.63,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,npayne18,17.25,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,parth-shirke-b55a5773,11.87,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,patrick-demers6,22.42,Low,Apply stricter access controls and monitoring. | Limit public visibility and audience exposure. | Reduce personal identifiable information exposure.
+tesla,patrick-glaser-90159a11,17.6,Low,Apply stricter access controls and monitoring. | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,patterson-robert,12.13,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,paul-coe-42a72242,15.45,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,paulvollmer,31.04,Moderate,Limit public visibility and audience exposure. | Apply stricter access controls and monitoring. | Reduce personal identifiable information exposure.
+tesla,peter-ehlers,24.81,Moderate,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,pia-lising-41869570,11.95,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,plaujr88,13.03,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,prasathramakrishnan,13.9,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,raj-jegannathan-9b566242,24.33,Moderate,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,raysethna,21.31,Low,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,ronish-raval,17.92,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,ryan-torres-20b08930,19.42,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,schzacj,22.12,Low,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,sharonluusc,12.68,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,shreeya-agarwal-130596,14.27,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,skgulati,19.93,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Limit public contact details (remove email/phone).
+tesla,snehashis-choudhury-90495119a,19.11,Low,Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target). | Reduce personal identifiable information exposure.
+tesla,srinagesh-keerti,20.13,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,surajprasad25,12.71,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,themayer,16.96,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Apply stricter access controls and monitoring.
+tesla,therodlyons,17.42,Low,Apply stricter access controls and monitoring. | Reduce personal identifiable information exposure. | Limit public visibility and audience exposure.
+tesla,viniarora,16.24,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Limit public contact details (remove email/phone).
+tesla,vrushti,12.0,Low,Limit public visibility and audience exposure. | Reduce personal identifiable information exposure. | Apply stricter access controls and monitoring.
+tesla,westbrookmorrill,24.87,Moderate,Apply stricter access controls and monitoring. | Provide phishing awareness training (high authority target). | Limit public visibility and audience exposure.
+tesla,zachary-lazaron,15.05,Low,Reduce personal identifiable information exposure. | Limit public visibility and audience exposure. | Provide phishing awareness training (high authority target).

@@ -1,0 +1,136 @@
+{
+  "company_name": "tesla",
+  "input_file": "C:\\Users\\yehia\\OneDrive\\Desktop\\SEVA\\SEVA\\data\\outputs\\tesla_staff_enriched.csv",
+  "validation": {
+    "required_fields": [
+      "id",
+      "name",
+      "first_name",
+      "last_name",
+      "profile_link",
+      "current_position",
+      "current_company"
+    ],
+    "missing_columns": [],
+    "is_valid": true
+  },
+  "types": [
+    {
+      "field": "id",
+      "expected_type": "integer",
+      "sample_values": [
+        "ACoAABKeSBIBjGqhGOTZPBWPpuoSr1OvjRaRv4k",
+        "ACoAABRC-vcBv-3c3gluTKVFPph0diypzB8_Nvs",
+        "ACoAJX-jS7sBiheVbIEbWl3iEiDEV9We0RabdbE"
+      ]
+    },
+    {
+      "field": "name",
+      "expected_type": "string",
+      "sample_values": [
+        "Alex Klibisz",
+        "Amir Solhi",
+        "LinkedIn Member"
+      ]
+    },
+    {
+      "field": "first_name",
+      "expected_type": "string",
+      "sample_values": [
+        "Alex",
+        "Amir",
+        "Dingkang"
+      ]
+    },
+    {
+      "field": "last_name",
+      "expected_type": "string",
+      "sample_values": [
+        "Klibisz",
+        "Solhi",
+        "Wang"
+      ]
+    },
+    {
+      "field": "profile_link",
+      "expected_type": "string",
+      "sample_values": [
+        "https://www.linkedin.com/in/alexklibisz",
+        "https://www.linkedin.com/in/amirsolhi",
+        "https://www.linkedin.com/search/results/people/headless"
+      ]
+    },
+    {
+      "field": "current_position",
+      "expected_type": "string",
+      "sample_values": [
+        "Staff Distributed Systems Engineer",
+        "Staff Software Engineer",
+        "Sr Software Engineer"
+      ]
+    },
+    {
+      "field": "current_company",
+      "expected_type": "string",
+      "sample_values": [
+        "Tesla",
+        "Tesla",
+        "Tesla"
+      ]
+    },
+    {
+      "field": "location",
+      "expected_type": "string",
+      "sample_values": [
+        "San Francisco Bay Area",
+        "Amstelveen, North Holland, Netherlands",
+        "Mountain View, California, United States"
+      ]
+    },
+    {
+      "field": "headline",
+      "expected_type": "string",
+      "sample_values": [
+        "Staff Distributed Systems Engineer | Tesla Energy",
+        "Software Engineer | Architect",
+        "Data Science and Analytics Lead - Service Demand Planning | Building Automated Forecasting Systems"
+      ]
+    },
+    {
+      "field": "followers",
+      "expected_type": "integer",
+      "sample_values": [
+        613.0,
+        1302.0,
+        860.0
+      ]
+    },
+    {
+      "field": "connections",
+      "expected_type": "integer",
+      "sample_values": [
+        604.0,
+        1276.0,
+        837.0
+      ]
+    },
+    {
+      "field": "skills",
+      "expected_type": "array",
+      "sample_values": [
+        "[{'name': 'Python', 'endorsements': 5, 'passed_assessment': None}, {'name': 'Convolutional Neural Networks', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Topic Modeling', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Web Development', 'endorsements': 8, 'passed_assessment': None}, {'name': 'JavaScript', 'endorsements': 8, 'passed_assessment': None}, {'name': 'Node.js', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Continuous Integration', 'endorsements': 0, 'passed_assessment': None}, {'name': 'React JS', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Java', 'endorsements': 7, 'passed_assessment': None}, {'name': 'AngularJS', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Firebase', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Mobile Application Development', 'endorsements': 0, 'passed_assessment': None}, {'name': 'KnockoutJS', 'endorsements': 0, 'passed_assessment': None}, {'name': 'CSS', 'endorsements': 4, 'passed_assessment': None}, {'name': 'HTML', 'endorsements': 4, 'passed_assessment': None}, {'name': 'C++', 'endorsements': 8, 'passed_assessment': None}, {'name': 'C#', 'endorsements': 2, 'passed_assessment': None}, {'name': 'Web Design', 'endorsements': 0, 'passed_assessment': None}, {'name': 'D3.js', 'endorsements': 0, 'passed_assessment': None}, {'name': 'PostgreSQL', 'endorsements': 0, 'passed_assessment': None}, {'name': 'MyBatis', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Database Development', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Big Data', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Git', 'endorsements': 0, 'passed_assessment': None}, {'name': 'MySQL', 'endorsements': 2, 'passed_assessment': None}, {'name': 'Photoshop', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Amazon Web Services (AWS)', 'endorsements': 0, 'passed_assessment': None}, {'name': 'WordPress', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Selenium', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Bootstrap', 'endorsements': 2, 'passed_assessment': None}, {'name': 'German', 'endorsements': 3, 'passed_assessment': None}, {'name': 'Polish', 'endorsements': 3, 'passed_assessment': None}]",
+        "[{'name': 'Software Observability', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Event Driven Architecture', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Grafana', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Node.js', 'endorsements': 0, 'passed_assessment': None}, {'name': 'TypeScript', 'endorsements': 0, 'passed_assessment': None}, {'name': 'WPF', 'endorsements': 5, 'passed_assessment': None}, {'name': 'ReBAC', 'endorsements': 0, 'passed_assessment': None}, {'name': 'OpenFGA', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Archimate', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Security Assertion Markup Language (SAML)', 'endorsements': 0, 'passed_assessment': None}, {'name': 'OpenID Connect', 'endorsements': 2, 'passed_assessment': None}, {'name': 'OpenID', 'endorsements': 0, 'passed_assessment': None}, {'name': 'C++', 'endorsements': 19, 'passed_assessment': None}, {'name': 'Software Architecture', 'endorsements': 6, 'passed_assessment': None}, {'name': 'Open Telemetry', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Distributed Systems', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Scrum', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Leading Development Teams', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Azure DevOps Services', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Event Driven', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Technical Solution Design', 'endorsements': 2, 'passed_assessment': None}, {'name': 'Diagramming', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Sequence Diagrams', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Information Architecture', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Scalable Architecture', 'endorsements': 2, 'passed_assessment': None}, {'name': 'New Relic', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Object-Oriented Programming (OOP)', 'endorsements': 4, 'passed_assessment': True}, {'name': 'Socket Programming', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Low Level Programming', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Network Security', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Microsoft Azure', 'endorsements': 2, 'passed_assessment': None}, {'name': '.NET Core', 'endorsements': 4, 'passed_assessment': None}, {'name': 'JavaScript', 'endorsements': 18, 'passed_assessment': None}, {'name': 'Entity Framework', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Microsoft SQL Server', 'endorsements': 2, 'passed_assessment': None}, {'name': 'Amazon Web Services (AWS)', 'endorsements': 0, 'passed_assessment': None}, {'name': 'ASP.NET', 'endorsements': 0, 'passed_assessment': None}, {'name': 'SQL', 'endorsements': 18, 'passed_assessment': None}, {'name': 'Java', 'endorsements': 23, 'passed_assessment': None}, {'name': 'GitHub', 'endorsements': 0, 'passed_assessment': None}, {'name': 'ASP.NET Core', 'endorsements': 3, 'passed_assessment': None}, {'name': 'Spring Boot', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Jenkins', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Hangfire', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Communication', 'endorsements': 2, 'passed_assessment': None}]",
+        "[{'name': 'Computer Vision', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Artificial Intelligence (AI)', 'endorsements': 3, 'passed_assessment': None}, {'name': 'C++', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Deep Learning', 'endorsements': 0, 'passed_assessment': None}, {'name': 'PyTorch', 'endorsements': 0, 'passed_assessment': None}, {'name': 'COMSOL Multiphysics', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Catia', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Python', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Machine Learning', 'endorsements': 0, 'passed_assessment': None}, {'name': 'MATLAB', 'endorsements': 0, 'passed_assessment': None}, {'name': 'AutoCAD', 'endorsements': 0, 'passed_assessment': True}, {'name': 'SolidWorks', 'endorsements': 0, 'passed_assessment': None}, {'name': 'C', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Linux', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Matlab', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Semiconductor Fabrication', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Python (Programming Language)', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Altium Designer', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Field-Programmable Gate Arrays (FPGA)', 'endorsements': 0, 'passed_assessment': None}, {'name': 'Arduino', 'endorsements': 0, 'passed_assessment': None}, {'name': 'C (Programming Language)', 'endorsements': 0, 'passed_assessment': None}]"
+      ]
+    },
+    {
+      "field": "emails_in_bio",
+      "expected_type": "array",
+      "sample_values": [
+        "kavyakothari97@gmail.com",
+        "tiacarrouthers@gmail.com",
+        "sanya.gul123@gmail.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "total_employees": 100,
+  "average_score": 18.8,
+  "max_score": 59.42,
+  "min_score": 5.17,
+  "severity_distribution": {
+    "Low": 82,
+    "Moderate": 17,
+    "High": 1
+  },
+  "percentiles": {
+    "p90": 27.52,
+    "p75": 21.11,
+    "p50": 17.11
+  },
+  "company_name": "tesla"
+}
