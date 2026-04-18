@@ -1,6 +1,6 @@
 {
   "company_name": "tesla",
-  "input_file": "C:\\Users\\yehia\\OneDrive\\Desktop\\SEVA\\SEVA\\data\\outputs\\tesla_staff_enriched.csv",
+  "input_file": "/app/data/outputs/tesla_staff_enriched.csv",
   "validation": {
     "required_fields": [
       "id",

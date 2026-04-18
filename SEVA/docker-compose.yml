@@ -1,0 +1,17 @@
+services:
+  seva:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: seva_app
+    stdin_open: true
+    tty: true
+    env_file:
+      - .env
+    working_dir: /app
+    volumes:
+      - ./data:/app/data
+      - ./Scoring_System/output:/app/Scoring_System/output
+      - ./config:/app/config:ro
+      - ./session.pkl:/app/session.pkl
+    command: python main.py

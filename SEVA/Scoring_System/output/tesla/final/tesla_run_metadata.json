@@ -3,10 +3,10 @@
   "schema_version": "task1-canonical-input-schema",
   "scoring_version": "refactored-v1",
   "feature_version": "refactored-v1",
-  "run_timestamp_utc": "2026-04-12T22:17:18.878353+00:00",
-  "input_source": "C:\\Users\\yehia\\OneDrive\\Desktop\\SEVA\\SEVA\\data\\outputs\\tesla_staff_enriched.csv",
-  "company_output_dir": "C:\\Users\\yehia\\OneDrive\\Desktop\\SEVA\\SEVA\\Scoring_System\\output\\tesla",
-  "intermediate_dir": "C:\\Users\\yehia\\OneDrive\\Desktop\\SEVA\\SEVA\\Scoring_System\\output\\tesla\\intermediate",
-  "final_dir": "C:\\Users\\yehia\\OneDrive\\Desktop\\SEVA\\SEVA\\Scoring_System\\output\\tesla\\final",
+  "run_timestamp_utc": "2026-04-18T21:38:38.837780+00:00",
+  "input_source": "/app/data/outputs/tesla_staff_enriched.csv",
+  "company_output_dir": "/app/Scoring_System/output/tesla",
+  "intermediate_dir": "/app/Scoring_System/output/tesla/intermediate",
+  "final_dir": "/app/Scoring_System/output/tesla/final",
   "execution_status": "success"
 }

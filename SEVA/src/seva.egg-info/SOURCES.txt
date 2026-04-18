@@ -28,6 +28,19 @@ src/seva/parsers/github_parser.py
 src/seva/parsers/linkedin_parser.py
 src/seva/parsers/stackoverflow_parser.py
 src/seva/parsers/twitter_parser.py
+src/seva/scoring/__init__.py
+src/seva/scoring/features_a.py
+src/seva/scoring/features_external.py
+src/seva/scoring/features_narrative.py
+src/seva/scoring/features_role.py
+src/seva/scoring/features_technical.py
+src/seva/scoring/normalization.py
+src/seva/scoring/pipeline.py
+src/seva/scoring/quality.py
+src/seva/scoring/schema.py
+src/seva/scoring/task6_analytics_original.py
+src/seva/scoring/task6_explanations_original.py
+src/seva/scoring/task6_remediation_original.py
 src/seva/services/__init__.py
 src/seva/services/domain_service.py
 src/seva/services/employee_service.py
@@ -38,5 +51,6 @@ src/seva/utils/validators.py
 src/tests/__init__.py
 src/tests/test_domain_service.py
 src/tests/test_parsers.py
+src/tests/test_scoring_pipeline_integration.py
 src/tests/test_text.py
 src/tests/test_validators.py

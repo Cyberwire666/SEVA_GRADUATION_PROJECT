@@ -5,3 +5,4 @@ __pycache__/
 accounts.db
 session.pkl
 data/outputs/*.csv
+SEVA_backup.zip
